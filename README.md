@@ -1,8 +1,8 @@
 # Radix Colors XCAssets
 
-Generate an Xcode asset catalog from the Radix Colors palettes.
+Use radix colors in your iOS and macOS apps.
 
-This repository contains a small Node.js script that converts Radix light and dark color scales into `.colorset` folders inside an `.xcassets` catalog. Each generated hue color includes a default light value and a dark-mode appearance value. The black and white alpha palettes are also generated as static overlay colors because they are designed to be the same in light and dark themes.
+This repository contains a small Node.js script that converts Radix light and dark color scales into `.colorset` folders inside an `.xcassets` catalog. Each generated hue color includes a default light value and a dark-mode appearance value. 
 
 ## Requirements
 
@@ -80,6 +80,13 @@ struct ContentView: View {
     }
 }
 ```
+
+## Credits
+
+Radix Colors
+
+- https://github.com/radix-ui/colors
+- https://www.radix-ui.com/colors
 
 ## License
 
